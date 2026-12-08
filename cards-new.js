@@ -4,8 +4,8 @@
       slug: "photo-to-text",
       ja: "写真から文字",
       en: "Photo to Text",
-      lineJa: "メモの写真を文字に。オフラインAI入り（約100 MB）、APKは最初からネットなしで動きます（63 MB）。手書きは英語が中心。",
-      lineEn: "Turn a photo of notes into text. Includes offline AI (~100 MB); the APK (63 MB) works offline from first launch. Handwriting reading is English-focused."
+      lineJa: "メモの写真を文字に。オフラインAI：初回のみ73 MBのダウンロード（進み具合を表示、切れても続きから）。APK（63 MB）はAI内蔵で最初からネットなしで動きます。手書きは英語が中心。",
+      lineEn: "Turn a photo of notes into text. Offline AI: one-time 73 MB download (progress shown, resumes if the connection drops); the APK (63 MB) has the AI built in and works offline from first launch. Handwriting reading is English-focused."
     },
     {
       slug: "ar-solar-system",
@@ -74,22 +74,22 @@
       slug: "kirinuki",
       ja: "きりぬき",
       en: "Cutout",
-      lineJa: "写真の背景を消して、組み合わせる。オフラインAI内蔵（約71 MB）。",
-      lineEn: "Remove backgrounds and build new pictures. Includes offline AI (~71 MB)."
+      lineJa: "写真の背景を消して、組み合わせる。オフラインAI：初回のみ44 MBのダウンロード。",
+      lineEn: "Remove backgrounds and build new pictures. Offline AI: one-time 44 MB download."
     },
     {
       slug: "keshigomu",
       ja: "けしゴム",
       en: "Eraser",
-      lineJa: "写真の中のいらない物を、なぞって消す。オフラインAI内蔵（約222 MB）。",
-      lineEn: "Brush over things in your photos to erase them. Includes offline AI (~222 MB)."
+      lineJa: "写真の中のいらない物を、なぞって消す。オフラインAI：初回のみ208 MBのダウンロード。",
+      lineEn: "Brush over things in your photos to erase them. Offline AI: one-time 208 MB download."
     },
     {
       slug: "kukkiri",
       ja: "くっきり写真",
       en: "Photo Sharpener",
-      lineJa: "小さい・ぼやけた写真を、くっきり拡大。オフラインAI内蔵（約19 MB）。",
-      lineEn: "Enlarge small or blurry photos, sharper. Includes offline AI (~19 MB)."
+      lineJa: "小さい・ぼやけた写真を、くっきり拡大。オフラインAI：初回のみ4.9 MBのダウンロード。",
+      lineEn: "Enlarge small or blurry photos, sharper. Offline AI: one-time 4.9 MB download."
     },
     {
       slug: "one-tap-ask",
@@ -109,22 +109,22 @@
       slug: "spell-camera",
       ja: "スペルチェックカメラ",
       en: "Spell Check Camera",
-      lineJa: "看板やメニューの英語のミスを見つける。オフラインAI内蔵（約7 MB）。",
-      lineEn: "Spot English spelling mistakes on signs and menus. Includes offline AI (~7 MB)."
+      lineJa: "看板やメニューの英語のミスを見つける。オフラインAI：初回のみ4.1 MBのダウンロード。",
+      lineEn: "Spot English spelling mistakes on signs and menus. Offline AI: one-time 4.1 MB download."
     },
     {
       slug: "camera-honyaku",
       ja: "カメラ翻訳",
       en: "Camera Translator",
-      lineJa: "日本語の看板や紙を、撮って英語で読む。オフラインAI内蔵（約145 MB）。",
-      lineEn: "Snap Japanese signs and papers, read them in English. Includes offline AI (~145 MB)."
+      lineJa: "日本語の看板や紙を、撮って英語で読む。カメラを向けるだけのライブ翻訳つき。オフラインAI：初回のみ225 MBのダウンロード。",
+      lineEn: "Snap Japanese signs and papers, read them in English, or point the camera for live translation. Offline AI: one-time 225 MB download."
     },
     {
       slug: "onsei-nyuryoku",
       ja: "音声入力",
       en: "Voice Typing",
-      lineJa: "話すだけで文字に。電波なしでも。オフラインAI内蔵（約102 MB）。",
-      lineEn: "Speak and it becomes text, even with no signal. Includes offline AI (~102 MB)."
+      lineJa: "話すだけで文字に。電波なしでも。オフラインAI：初回のみ209 MBのダウンロード。",
+      lineEn: "Speak and it becomes text, even with no signal. Offline AI: one-time 209 MB download."
     },
     {
       slug: "classroom-printables",
