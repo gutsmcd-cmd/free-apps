@@ -4,6 +4,8 @@
    small tip for adding it from Safari / Chrome. Plain JS, loaded last. */
 (function () {
   var APK_DIR = "./apk/";
+  var APK_FILE = {"ar-measure": "AR-Tape-Measure", "iki-wo-suu": "Breathe", "camera-honyaku": "Camera-Translator", "classroom-printables": "Classroom-Printables", "iroawase": "Color-Mix", "count-ippatsu": "Count-Once", "kirinuki": "Cutout", "keshigomu": "Eraser", "me-no-taisou": "Eye-Rest", "hakaru-dake": "Just-Time", "kitchen-timer": "Kitchen-Timer", "deka-moji": "Lyrics-Enlarger", "giji-memo": "Meeting-Notes", "moms-photo-studio": "Moms-Photo-Studio", "kukkiri": "Photo-Sharpener", "photo-to-text": "Photo-to-Text", "space-learning-lab": "space-learning-lab", "u74-picture-todo": "Picture-To-Do", "read-aloud": "Read-Aloud", "u74-garden": "Sakura-Matcha-Garden", "yomiage-ita": "Simple-Teleprompter", "spell-camera": "Spell-Check-Camera", "moji-nose": "Text-on-Photo", "kanban-kami": "To-Do-Board", "douga-shiboru": "Video-Shrinker", "onsei-nyuryoku": "Voice-Typing", "ato-nannichi": "Days-Left", "collage-chou": "Photo-Collage", "gazou-shiboru": "Shrink-Image", "gomi-touban": "Trash-Duty", "in-wo-osu": "Stamp-and-Sign", "kaimono-memo": "Shopping-List", "long-shot": "Long-Shot", "loupe": "Magnifier", "moji-kazoeru": "Character-Count", "mosaic-ippatsu": "Blur-Out", "osaka-takken": "Osaka-Real-Estate-Study", "pdf-ippatsu": "PDF-Joiner", "poco-a-poco": "Poco-a-Poco", "qr-card": "qr-card", "qr-ippatsu": "QR-Make-and-Scan", "rie-trip": "rie-trip", "satto-memo": "Quick-Memo", "shirley-picture-wishes": "Picture-Wishes-for-Mom", "tabi-no-mochimono": "Trip-Packing", "tabi-no-phrase": "Travel-Phrases", "teikei-bun": "My-Common-Phrases", "three-things": "Three-Things", "u74-songs": "Study-Songs-U74", "u74-summarize": "Summarizer-U74", "warikan": "Split-Bill", "yajirushi-ippatsu": "Screenshot-Arrows", "zairyu-reminder": "Residence-Reminder", "cube-drop": "Cube-Drop-Kernelport", "neon-skyway": "neon-skyway", "rie-quest-3d": "rie-quest-3d", "night-audit": "night-audit", "vine-night": "vine-night", "alley-quest": "alley-quest", "last-copy": "last-copy", "ar-solar-system": "ar-solar-system", "one-tap-ask": "One-Tap-Ask", "origami-steps": "origami-steps", "wakariyasuku": "Make-It-Clear", "message-decoder": "Message-Decoder", "simple-home": "Simple-Home", "app-guide": "App-Guide", "black-screen": "Black-Screen", "floating-clock": "Floating-Clock", "offline-browser": "Offline-Browser", "koro-corgi": "Koro-Corgi", "ask-all": "ask-all", "yakusu": "Page-Translator"};
+  function apkFile(slug) { return APK_DIR + (APK_FILE[slug] || slug) + ".apk"; }
   var UA = navigator.userAgent || "";
   var IS_ANDROID = /Android/i.test(UA);
   var IS_IOS = /iPhone|iPad|iPod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
@@ -57,7 +59,7 @@
   var apkCache = {};
   function apkExists(name) {
     if (!(name in apkCache)) {
-      apkCache[name] = fetch(APK_DIR + name + ".apk", { method: "HEAD", cache: "no-cache" })
+      apkCache[name] = fetch(apkFile(name), { method: "HEAD", cache: "no-cache" })
         .then(function (r) { return r.ok; })
         .catch(function () { return false; });
     }
@@ -102,7 +104,7 @@
     apkExists(slug).then(function (ok) {
       if (!ok || card.querySelector(".inst")) return; // no APK yet: keep the card as it was
       var box = addBox(card);
-      box.innerHTML = '<a class="open-btn" href="' + APK_DIR + slug + '.apk" download>' + t("アプリを入れる", "Install app") + "</a>";
+      box.innerHTML = '<a class="open-btn" href="' + apkFile(slug) + '" download>' + t("アプリを入れる", "Install app") + "</a>";
       var body = "";
       if (appUrl) {
         body += "<p>" + t('<a href="' + appUrl + '" rel="noopener">ブラウザで開く</a>（インストールせずに使う）', '<a href="' + appUrl + '" rel="noopener">Open in browser</a> (use without installing)') + "</p>" +

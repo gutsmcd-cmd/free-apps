@@ -3,11 +3,11 @@
   var KEY = "m-free-apps-lang";
 
   function current() {
-    return document.documentElement.lang === "en" ? "en" : "ja";
+    return document.documentElement.lang === "ja" ? "ja" : "en";
   }
 
   function apply(lang) {
-    var next = lang === "en" ? "en" : "ja";
+    var next = lang === "ja" ? "ja" : "en";
     document.documentElement.lang = next;
     try { localStorage.setItem(KEY, next); } catch (e) {}
     document.querySelectorAll(".lang-btn").forEach(function (btn) {
