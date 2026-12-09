@@ -102,8 +102,8 @@
       slug: "wakariyasuku",
       ja: "わかりやすく",
       en: "Make It Clear",
-      lineJa: "難しい文章を、やさしく言いかえる。",
-      lineEn: "Rewrite hard text in plain words."
+      lineJa: "難しい文章を、やさしく言いかえる。書き直しは無料のオンラインAIなのでインターネットが必要。写真の文字読み取りは端末内で動作（初回のみ約9 MBのダウンロード、APK 9.5 MBには内蔵）。",
+      lineEn: "Rewrite hard text in plain words. Rewriting uses a free online AI, so it needs internet. Reading text from photos runs on your device (one-time 9 MB download; built into the 9.5 MB APK)."
     },
     {
       slug: "spell-camera",
