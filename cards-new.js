@@ -43,49 +43,49 @@
       lineEn: "Read small print with your camera."
     },
     {
-      slug: "collage-chou",
+      slug: "photo-collage",
       ja: "コラージュ帳",
       en: "Photo Collage",
       lineJa: "写真を並べて、1枚に。",
       lineEn: "Put photos side by side, as one."
     },
     {
-      slug: "in-wo-osu",
+      slug: "stamp-and-sign",
       ja: "はんこ押し",
       en: "Stamp & Sign",
       lineJa: "書類に、はんこやサインを。",
       lineEn: "Add your seal or signature to a document."
     },
     {
-      slug: "tabi-no-phrase",
+      slug: "travel-phrases",
       ja: "旅のフレーズ",
       en: "Travel Phrases",
       lineJa: "画面を見せて伝える、旅の会話集。",
       lineEn: "Show a phrase to people abroad."
     },
     {
-      slug: "iki-wo-suu",
+      slug: "breathe",
       ja: "いきをすう",
       en: "Breathe",
       lineJa: "ゆっくり、息を整える。",
       lineEn: "Slow down and breathe."
     },
     {
-      slug: "kirinuki",
+      slug: "cutout",
       ja: "きりぬき",
       en: "Cutout",
       lineJa: "写真の背景を消して、組み合わせる。オフラインAI：初回のみ44 MBのダウンロード。",
       lineEn: "Remove backgrounds and build new pictures. Offline AI: one-time 44 MB download."
     },
     {
-      slug: "keshigomu",
+      slug: "eraser",
       ja: "けしゴム",
       en: "Eraser",
       lineJa: "写真の中のいらない物を、なぞって消す。オフラインAI：初回のみ208 MBのダウンロード。",
       lineEn: "Brush over things in your photos to erase them. Offline AI: one-time 208 MB download."
     },
     {
-      slug: "kukkiri",
+      slug: "photo-sharpener",
       ja: "くっきり写真",
       en: "Photo Sharpener",
       lineJa: "小さい・ぼやけた写真を、くっきり拡大。オフラインAI：初回のみ4.9 MBのダウンロード。",
@@ -99,7 +99,7 @@
       lineEn: "Send ready-made questions to your AI in one tap."
     },
     {
-      slug: "wakariyasuku",
+      slug: "make-it-clear",
       ja: "わかりやすく",
       en: "Make It Clear",
       lineJa: "難しい文章を、やさしく言いかえる。書き直しは無料のオンラインAIなのでインターネットが必要。写真の文字読み取りは端末内で動作（初回のみ約9 MBのダウンロード、APK 9.5 MBには内蔵）。",
@@ -113,14 +113,14 @@
       lineEn: "Spot English spelling mistakes on signs and menus. Offline AI: one-time 4.1 MB download."
     },
     {
-      slug: "camera-honyaku",
+      slug: "camera-translator",
       ja: "カメラ翻訳",
       en: "Camera Translator",
       lineJa: "日本語の看板や紙を、撮って英語で読む。カメラを向けるだけのライブ翻訳つき。オフラインAI：初回のみ225 MBのダウンロード。",
       lineEn: "Snap Japanese signs and papers, read them in English, or point the camera for live translation. Offline AI: one-time 225 MB download."
     },
     {
-      slug: "onsei-nyuryoku",
+      slug: "voice-typing",
       ja: "音声入力",
       en: "Voice Typing",
       lineJa: "話すだけで文字に。電波なしでも。オフラインAI：初回のみ209 MBのダウンロード。",
@@ -156,7 +156,7 @@
   // cards-a.js / cards-b.js add their cards asynchronously, so wait for the
   // 動画しぼる (Video Shrinker) card and insert just before it. Fall back to appending.
   function findSoon() {
-    var a = mount.querySelector('article.card a[href*="/douga-shiboru/"]');
+    var a = mount.querySelector('article.card a[href*="/video-shrinker/"]');
     return a ? a.closest("article") : null;
   }
 

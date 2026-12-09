@@ -10,17 +10,17 @@ Marketing site for Mat’s free offline app family.
 | --- | --- | --- |
 | Three Things | General | https://gutsmcd-cmd.github.io/three-things/ |
 | Long Shot | General | https://gutsmcd-cmd.github.io/long-shot/ |
-| 画像しぼる | Japanese-first | https://gutsmcd-cmd.github.io/gazou-shiboru/ |
+| 画像しぼる | Japanese-first | https://gutsmcd-cmd.github.io/shrink-image/ |
 | ポコ・ア・ポコ スペイン語 (Poco a Poco) | Japanese-first | https://gutsmcd-cmd.github.io/poco-a-poco/ |
-| あと何日 | Japanese-first | https://gutsmcd-cmd.github.io/ato-nannichi/ |
-| 旅の持ち物 | Japanese-first | https://gutsmcd-cmd.github.io/tabi-no-mochimono/ |
-| 定型ぶん | Japanese-first | https://gutsmcd-cmd.github.io/teikei-bun/ |
-| モザイク一発 | Japanese-first | https://gutsmcd-cmd.github.io/mosaic-ippatsu/ |
-| 矢印一発 | Japanese-first | https://gutsmcd-cmd.github.io/yajirushi-ippatsu/ |
-| さっとメモ | Japanese-first | https://gutsmcd-cmd.github.io/satto-memo/ |
-| QR一発 | Japanese-first | https://gutsmcd-cmd.github.io/qr-ippatsu/ |
-| わりかん | Japanese-first | https://gutsmcd-cmd.github.io/warikan/ |
-| カウント一発 | Japanese-first | https://gutsmcd-cmd.github.io/count-ippatsu/ |
+| あと何日 | Japanese-first | https://gutsmcd-cmd.github.io/days-left/ |
+| 旅の持ち物 | Japanese-first | https://gutsmcd-cmd.github.io/trip-packing/ |
+| 定型ぶん | Japanese-first | https://gutsmcd-cmd.github.io/my-common-phrases/ |
+| モザイク一発 | Japanese-first | https://gutsmcd-cmd.github.io/blur-out/ |
+| 矢印一発 | Japanese-first | https://gutsmcd-cmd.github.io/screenshot-arrows/ |
+| さっとメモ | Japanese-first | https://gutsmcd-cmd.github.io/quick-memo/ |
+| QR一発 | Japanese-first | https://gutsmcd-cmd.github.io/qr-make-and-scan/ |
+| わりかん | Japanese-first | https://gutsmcd-cmd.github.io/split-bill/ |
+| カウント一発 | Japanese-first | https://gutsmcd-cmd.github.io/count-once/ |
 | キッチンタイマー | Japanese-first | https://gutsmcd-cmd.github.io/kitchen-timer/ |
 
 Private apps (e.g. personal travel kits) are intentionally **not** listed.
